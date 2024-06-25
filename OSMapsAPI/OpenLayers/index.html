@@ -6,7 +6,21 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<script type="text/javascript" src="https://cdn.rawgit.com/openlayers/openlayers.github.io/master/en/v5.3.0/build/ol.js"></script>
         <link rel="stylesheet" href="https://cdn.rawgit.com/openlayers/openlayers.github.io/master/en/v5.3.0/css/ol.css" />
-        <link rel="stylesheet" href="../css/map.css" />
+        <style>
+            body {
+                margin: 0;
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                text-align: center;
+                font-family: sans-serif;
+            }
+
+            #map {
+                flex: 1 0 auto;
+                margin: 10px;
+            }
+        </style>
     </head>
     <body>
         <div>
@@ -20,7 +34,6 @@
             <button type="submit">Load map</button>
         </form>
         <div id="map"></div>
-        <div id="logo"></div>
 		<script type="text/javascript" src="js/map.js"></script>
     </body>
 </html>
